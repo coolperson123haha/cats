@@ -4,4 +4,10 @@
 <body>
   <h1> cats</h1>
   <img src="https://cataas.com/cat" width="400" height="400" style="object-fit: cover;">
+  <button id="refresh">New Cat</button>
+  <script>
+    document.getElementById("refresh").addEventListener("click", function () {
+      location.reload();
+    });
+  </script>
 </body>
